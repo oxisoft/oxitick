@@ -2,7 +2,7 @@ openapi: 3.0.3
 info:
   title: OxiTick API
   description: |
-    OxiTick server is a self-hosted Golang backend for the OxiTick offline-first todo/note application.
+    OxiTick server is a self-hosted Golang backend for the OxiTick offline-first tasks and notes application.
     
     ## Features
     - **Pure Go**: No CGO dependencies, cross-platform compatible

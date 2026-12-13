@@ -1,7 +1,7 @@
 # OxiTick Server — API & self-hosting
 
 Self-hosted sync server for **[OxiTick](https://oxitick.com)**, a private,
-offline-first app for personal and collaborative to-do lists and notes. The app
+offline-first app for personal and collaborative tasks and notes. The app
 works fully offline; point it at this server to sync across devices and share
 lists with the people you choose. Your data stays on infrastructure you control:
 no third-party cloud, no tracking, no ads.
@@ -14,7 +14,7 @@ and how to run it. The server itself is distributed as a container image.
 - **Website:** <https://oxitick.com>
 - **MCP server for AI assistants:** <https://github.com/oxisoft/oxitick-mcp>
 
-> ⚠️ **Never store passwords in OxiTick.** A to-do and notes manager is private,
+> ⚠️ **Never store passwords in OxiTick.** A tasks and notes manager is private,
 > but it is not a vault. Passwords, recovery codes and other secrets belong in
 > something built for them, with encryption at rest and a secret-specific
 > security model. For a personal, cloud-free password manager we recommend
