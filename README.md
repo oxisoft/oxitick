@@ -162,6 +162,14 @@ small burst. Over the limit you get `429` and a `Retry-After` you should honour.
 
 ---
 
+## Related
+
+- **[Habit Observer](https://habit.observer/)**: a private habit tracker. No account, and the
+  data stays on your device, the same promise as OxiTick.
+- **[OxiTalk](https://oxitalk.com/)** ([source](https://github.com/oxisoft/oxitalk)): an
+  open-source Matrix chat app. A good fit if you already run your own server, as you do for
+  OxiTick sync.
+
 ## Reporting problems
 
 Issues and questions about the API or these docs: use this repository's issue
